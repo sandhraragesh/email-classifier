@@ -170,7 +170,7 @@ Email-Spam-Classification/
 
 B.Tech Computer Science and Engineering
 
-GitHub: [Add your GitHub Profile Link](https://github.com/your-username)
+GitHub: [Add your GitHub Profile Link](https://github.com/sandhraragesh)
 
 ---
 
